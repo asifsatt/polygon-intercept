@@ -1,0 +1,13 @@
+{
+  "name": "Polygon Intercept",
+  "short_name": "Polygon",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0a1a3a",
+  "theme_color": "#1c64d8",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
